@@ -1,0 +1,8 @@
+[package]
+org = "ChiranFernando"
+name = "sample_workspace"
+version = "0.1.0"
+title = "Sample workspace"
+
+[build-options]
+sticky = true
