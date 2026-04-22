@@ -1,2 +1,2 @@
 [workspace]
-packages = ["sample_workspace"]
+packages = ["sample_workspace", "int2"]

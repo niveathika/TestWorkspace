@@ -1,0 +1,9 @@
+[package]
+org = "nivea"
+name = "int2"
+version = "0.1.0"
+distribution = "2201.13.3"
+title = "int2"
+
+[build-options]
+sticky = true
